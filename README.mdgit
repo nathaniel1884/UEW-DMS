@@ -1,0 +1,2 @@
+"# UEW-DMS"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/nathaniel1884/UEW-DMS.gitgit push -u origin main
+"# UEW-DMS"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/nathaniel1884/UEW-DMS.gitgit push -u origin main
